@@ -1,5 +1,5 @@
 # 💫 About Me:
-💻 Computer Science Engineering Student<br><br>🤖 Aspiring AI Engineer<br><br>🧠 Passionate about AI, Machine Learning, LLMs, RAG, and Computer Vision<br><br>⚡ Building AI-powered applications and automation tools<br><br>📚 Currently learning about Agentic AI, MLOps, and Cloud Technologies
+💻 Computer Science Engineering Student<br><br>🤖 Aspiring AI Engineer<br><br>🧠 Passionate about AI, Machine Learning, LLMs, RAG, and Computer Vision<br><br>⚡ Building AI-powered applications and automation tools<br><br>📚 Currently learning about Agentic and Gen AI, MLOps, and Cloud Technologies
 
 
 # 💻 Tech Stack:
